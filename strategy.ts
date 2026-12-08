@@ -5,9 +5,9 @@ export const defaultParams = {
   target: 1.6, trail: 0.30, stop: 0.22, maxHold: 15000,
   short: 100, medium: 450, exposure: 0.44, tranche: 0.35,
   dip: true, minAge: 20, cooldown: 3000, organicTrades: 30,
-  highLookback: 450, reversal: 20, stale: 2500, accel: 0,
-  addGain: 0.99, addDelay: 10, flush: 0.65, reserveCeiling: 85,
-  buyHigh: 0.85, creatorExit: 5, minLowGain: 0, minBuySlots: 1,
+  highLookback: 1500, reversal: 20, stale: 2500, accel: 0.15,
+  addGain: 1.02, addDelay: 10, flush: 0.65, reserveCeiling: 85,
+  buyHigh: 0.85, creatorExit: 5, minLowGain: 0, minBuySlots: 3,
 };
 type Params = typeof defaultParams;
 type Tick = { slot: number; buy: boolean; sol: number; user: string; price: number; creator: boolean };
