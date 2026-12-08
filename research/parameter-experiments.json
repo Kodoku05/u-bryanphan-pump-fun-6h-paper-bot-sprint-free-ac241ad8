@@ -1,0 +1,1383 @@
+[
+  {
+    "params": {},
+    "fee": 1,
+    "pnl": 1.159475612,
+    "dd": 0.17329200722632565,
+    "trips": 131,
+    "mints": 89,
+    "fills": 297,
+    "experiment_file": "research/sweep-final.jsonl"
+  },
+  {
+    "params": {
+      "trail": 0.32
+    },
+    "fee": 1,
+    "pnl": 0.875117938,
+    "dd": 0.18778749706445375,
+    "trips": 130,
+    "mints": 89,
+    "fills": 295,
+    "experiment_file": "research/sweep-final.jsonl"
+  },
+  {
+    "params": {
+      "flush": 0.6
+    },
+    "fee": 1,
+    "pnl": 1.042061892,
+    "dd": 0.18505052920666376,
+    "trips": 131,
+    "mints": 89,
+    "fills": 294,
+    "experiment_file": "research/sweep-final.jsonl"
+  },
+  {
+    "params": {
+      "flush": 0.7
+    },
+    "fee": 1,
+    "pnl": 1.166464731,
+    "dd": 0.16761019759539986,
+    "trips": 137,
+    "mints": 94,
+    "fills": 310,
+    "experiment_file": "research/sweep-final.jsonl"
+  },
+  {
+    "params": {
+      "cooldown": 3500
+    },
+    "fee": 1,
+    "pnl": 0.920206423,
+    "dd": 0.17814303964537304,
+    "trips": 128,
+    "mints": 89,
+    "fills": 289,
+    "experiment_file": "research/sweep-final.jsonl"
+  },
+  {
+    "params": {
+      "highLookback": 2000
+    },
+    "fee": 1,
+    "pnl": -1.74128038,
+    "dd": 0.19105653069999995,
+    "trips": 130,
+    "mints": 89,
+    "fills": 293,
+    "experiment_file": "research/sweep-final.jsonl"
+  },
+  {
+    "params": {},
+    "fee": 1,
+    "pnl": -3.303335509,
+    "dd": 0.4080321790820629,
+    "trips": 151,
+    "mints": 72,
+    "fills": 420,
+    "experiment_file": "research/sweep1.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 15,
+      "minBuyers": 6,
+      "minNet": 2,
+      "organicTrades": 80,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 8,
+      "cooldown": 3000
+    },
+    "fee": 1,
+    "pnl": -3.724486242,
+    "dd": 0.4380869110753519,
+    "trips": 55,
+    "mints": 40,
+    "fills": 175,
+    "experiment_file": "research/sweep1.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 20,
+      "minBuyers": 8,
+      "minNet": 3,
+      "organicTrades": 100,
+      "dip": false,
+      "trail": 0.28,
+      "reversal": 10,
+      "cooldown": 3000,
+      "maxHold": 6000
+    },
+    "fee": 1,
+    "pnl": -3.590322721,
+    "dd": 0.41239085329741254,
+    "trips": 47,
+    "mints": 38,
+    "fills": 142,
+    "experiment_file": "research/sweep1.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 8,
+      "minBuyers": 6,
+      "minNet": 1.5,
+      "organicTrades": 60,
+      "dip": false,
+      "trail": 0.2,
+      "reversal": 5,
+      "cooldown": 1500
+    },
+    "fee": 1,
+    "pnl": -3.902825526,
+    "dd": 0.4632754003560925,
+    "trips": 73,
+    "mints": 46,
+    "fills": 236,
+    "experiment_file": "research/sweep1.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 40,
+      "organicTrades": 100,
+      "minAge": 100,
+      "minBuySlots": 3,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 10,
+      "stale": 2000,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "buyHigh": 0.95,
+      "highLookback": 150,
+      "addGain": 1.04,
+      "addDelay": 20
+    },
+    "fee": 1,
+    "pnl": -3.348492604,
+    "dd": 0.406999734788716,
+    "trips": 37,
+    "mints": 33,
+    "fills": 95,
+    "experiment_file": "research/sweep10.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 50,
+      "organicTrades": 100,
+      "minAge": 100,
+      "minBuySlots": 3,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 10,
+      "stale": 2000,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "buyHigh": 0.95,
+      "highLookback": 150,
+      "addGain": 1.04,
+      "addDelay": 20
+    },
+    "fee": 1,
+    "pnl": -4.196100607,
+    "dd": 0.46644715895937017,
+    "trips": 43,
+    "mints": 38,
+    "fills": 122,
+    "experiment_file": "research/sweep10.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 30,
+      "organicTrades": 100,
+      "minAge": 100,
+      "minBuySlots": 3,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 10,
+      "stale": 2000,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "buyHigh": 0.95,
+      "highLookback": 150,
+      "addGain": 1.04,
+      "addDelay": 20
+    },
+    "fee": 1,
+    "pnl": -3.790067911,
+    "dd": 0.45109247285915677,
+    "trips": 41,
+    "mints": 35,
+    "fills": 121,
+    "experiment_file": "research/sweep10.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 60,
+      "organicTrades": 100,
+      "minAge": 100,
+      "minBuySlots": 3,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 10,
+      "stale": 2000,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "buyHigh": 0.95,
+      "highLookback": 150,
+      "addGain": 1.04,
+      "addDelay": 20
+    },
+    "fee": 1,
+    "pnl": -3.364487409,
+    "dd": 0.38168772342634816,
+    "trips": 40,
+    "mints": 37,
+    "fills": 109,
+    "experiment_file": "research/sweep10.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 100,
+      "dip": true,
+      "trail": 0.23,
+      "reversal": 5,
+      "cooldown": 1200
+    },
+    "fee": 1,
+    "pnl": -1.263180887,
+    "dd": 0.13779463199999997,
+    "trips": 105,
+    "mints": 86,
+    "fills": 210,
+    "experiment_file": "research/sweep11.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 100,
+      "dip": true,
+      "trail": 0.23,
+      "reversal": 8,
+      "cooldown": 3000,
+      "highLookback": 1500
+    },
+    "fee": 1,
+    "pnl": -1.540257838,
+    "dd": 0.17202498070000005,
+    "trips": 103,
+    "mints": 88,
+    "fills": 206,
+    "experiment_file": "research/sweep11.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 100,
+      "dip": true,
+      "trail": 0.23,
+      "reversal": 5,
+      "cooldown": 1200,
+      "highLookback": 2400
+    },
+    "fee": 1,
+    "pnl": -1.906877784,
+    "dd": 0.20668450274019878,
+    "trips": 130,
+    "mints": 88,
+    "fills": 260,
+    "experiment_file": "research/sweep11.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 40,
+      "organicTrades": 60,
+      "dip": true,
+      "trail": 0.25,
+      "reversal": 8,
+      "cooldown": 2000,
+      "highLookback": 1500
+    },
+    "fee": 1,
+    "pnl": -3.753232502,
+    "dd": 0.41271278850785853,
+    "trips": 57,
+    "mints": 40,
+    "fills": 131,
+    "experiment_file": "research/sweep11.jsonl"
+  },
+  {
+    "params": {
+      "flush": 0.6
+    },
+    "fee": 1,
+    "pnl": 0.1338925,
+    "dd": 0.2527046614943522,
+    "trips": 133,
+    "mints": 90,
+    "fills": 326,
+    "experiment_file": "research/sweep12.jsonl"
+  },
+  {
+    "params": {
+      "flush": 0.7
+    },
+    "fee": 1,
+    "pnl": 0.291703211,
+    "dd": 0.2288176275490601,
+    "trips": 137,
+    "mints": 94,
+    "fills": 346,
+    "experiment_file": "research/sweep12.jsonl"
+  },
+  {
+    "params": {
+      "trail": 0.28
+    },
+    "fee": 1,
+    "pnl": -1.803270085,
+    "dd": 0.23412999778864862,
+    "trips": 136,
+    "mints": 90,
+    "fills": 343,
+    "experiment_file": "research/sweep12.jsonl"
+  },
+  {
+    "params": {
+      "trail": 0.32
+    },
+    "fee": 1,
+    "pnl": 0.100475661,
+    "dd": 0.24616797010386537,
+    "trips": 134,
+    "mints": 90,
+    "fills": 338,
+    "experiment_file": "research/sweep12.jsonl"
+  },
+  {
+    "params": {
+      "cooldown": 2500
+    },
+    "fee": 1,
+    "pnl": -2.659775292,
+    "dd": 0.2736238782,
+    "trips": 141,
+    "mints": 90,
+    "fills": 345,
+    "experiment_file": "research/sweep12.jsonl"
+  },
+  {
+    "params": {
+      "cooldown": 3500
+    },
+    "fee": 1,
+    "pnl": -0.177003002,
+    "dd": 0.24377188374795333,
+    "trips": 130,
+    "mints": 90,
+    "fills": 327,
+    "experiment_file": "research/sweep12.jsonl"
+  },
+  {
+    "params": {
+      "accel": 0.15
+    },
+    "fee": 1,
+    "pnl": 0.267518846,
+    "dd": 0.23655921038343597,
+    "trips": 135,
+    "mints": 90,
+    "fills": 337,
+    "experiment_file": "research/sweep13.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3
+    },
+    "fee": 1,
+    "pnl": 1.21943538,
+    "dd": 0.18207719241299236,
+    "trips": 125,
+    "mints": 89,
+    "fills": 309,
+    "experiment_file": "research/sweep13.jsonl"
+  },
+  {
+    "params": {
+      "addGain": 1.04
+    },
+    "fee": 1,
+    "pnl": -0.289814109,
+    "dd": 0.2634920619438015,
+    "trips": 136,
+    "mints": 90,
+    "fills": 326,
+    "experiment_file": "research/sweep13.jsonl"
+  },
+  {
+    "params": {
+      "trail": 0.35
+    },
+    "fee": 1,
+    "pnl": -0.347845901,
+    "dd": 0.2760003752917056,
+    "trips": 133,
+    "mints": 90,
+    "fills": 337,
+    "experiment_file": "research/sweep13.jsonl"
+  },
+  {
+    "params": {
+      "trail": 0.4
+    },
+    "fee": 1,
+    "pnl": -0.997309684,
+    "dd": 0.3132480361492779,
+    "trips": 134,
+    "mints": 90,
+    "fills": 346,
+    "experiment_file": "research/sweep13.jsonl"
+  },
+  {
+    "params": {
+      "highLookback": 600
+    },
+    "fee": 1,
+    "pnl": 0.472142246,
+    "dd": 0.2324743896051964,
+    "trips": 137,
+    "mints": 90,
+    "fills": 335,
+    "experiment_file": "research/sweep13.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 2
+    },
+    "fee": 1,
+    "pnl": 0.251801396,
+    "dd": 0.23976594759348546,
+    "trips": 132,
+    "mints": 90,
+    "fills": 330,
+    "experiment_file": "research/sweep14.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 4
+    },
+    "fee": 1,
+    "pnl": -0.169324383,
+    "dd": 0.23941536655060758,
+    "trips": 120,
+    "mints": 89,
+    "fills": 283,
+    "experiment_file": "research/sweep14.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "addGain": 1.02
+    },
+    "fee": 1,
+    "pnl": 0.903777096,
+    "dd": 0.17829967274626357,
+    "trips": 125,
+    "mints": 89,
+    "fills": 303,
+    "experiment_file": "research/sweep14.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "trail": 0.32
+    },
+    "fee": 1,
+    "pnl": 1.007312008,
+    "dd": 0.1910052644918605,
+    "trips": 124,
+    "mints": 89,
+    "fills": 308,
+    "experiment_file": "research/sweep14.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "cooldown": 3500
+    },
+    "fee": 1,
+    "pnl": 0.882451561,
+    "dd": 0.17142542125796667,
+    "trips": 120,
+    "mints": 89,
+    "fills": 296,
+    "experiment_file": "research/sweep14.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "highLookback": 1500
+    },
+    "fee": 1,
+    "pnl": 1.245372214,
+    "dd": 0.17456809467353018,
+    "trips": 131,
+    "mints": 89,
+    "fills": 300,
+    "experiment_file": "research/sweep14.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "addGain": 1.02,
+      "trail": 0.32
+    },
+    "fee": 1,
+    "pnl": 0.622950341,
+    "dd": 0.19276364631988285,
+    "trips": 124,
+    "mints": 89,
+    "fills": 301,
+    "experiment_file": "research/sweep15.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "addGain": 1.04,
+      "trail": 0.32
+    },
+    "fee": 1,
+    "pnl": 0.774165941,
+    "dd": 0.18396858357059376,
+    "trips": 124,
+    "mints": 89,
+    "fills": 293,
+    "experiment_file": "research/sweep15.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "addGain": 1.02,
+      "highLookback": 1500
+    },
+    "fee": 1,
+    "pnl": 1.159475612,
+    "dd": 0.17329200722632565,
+    "trips": 131,
+    "mints": 89,
+    "fills": 297,
+    "experiment_file": "research/sweep15.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "addGain": 1.02,
+      "flush": 0.6
+    },
+    "fee": 1,
+    "pnl": 0.750720811,
+    "dd": 0.1928987361424389,
+    "trips": 125,
+    "mints": 89,
+    "fills": 296,
+    "experiment_file": "research/sweep15.jsonl"
+  },
+  {
+    "params": {
+      "minBuySlots": 3,
+      "addGain": 1.02,
+      "flush": 0.7
+    },
+    "fee": 1,
+    "pnl": 0.914799295,
+    "dd": 0.17206817085760162,
+    "trips": 130,
+    "mints": 94,
+    "fills": 316,
+    "experiment_file": "research/sweep15.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 60,
+      "dip": false,
+      "trail": 0.18,
+      "reversal": 20,
+      "stale": 1800,
+      "maxHold": 6000,
+      "cooldown": 4000
+    },
+    "fee": 1,
+    "pnl": -3.857919129,
+    "dd": 0.4187287548050169,
+    "trips": 79,
+    "mints": 54,
+    "fills": 260,
+    "experiment_file": "research/sweep2.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 10,
+      "organicTrades": 100,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.22,
+      "reversal": 20,
+      "stale": 1800,
+      "maxHold": 8000,
+      "cooldown": 4000
+    },
+    "fee": 1,
+    "pnl": -3.482708421,
+    "dd": 0.4116441146354196,
+    "trips": 61,
+    "mints": 47,
+    "fills": 208,
+    "experiment_file": "research/sweep2.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 20,
+      "organicTrades": 100,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.35,
+      "reversal": 20,
+      "stale": 1800,
+      "maxHold": 8000,
+      "cooldown": 4000
+    },
+    "fee": 1,
+    "pnl": -4.3109283,
+    "dd": 0.4797640696153631,
+    "trips": 45,
+    "mints": 37,
+    "fills": 141,
+    "experiment_file": "research/sweep2.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 30,
+      "organicTrades": 150,
+      "minBuyers": 8,
+      "minNet": 3,
+      "dip": false,
+      "trail": 0.22,
+      "reversal": 15,
+      "stale": 1800,
+      "maxHold": 8000,
+      "cooldown": 4000
+    },
+    "fee": 1,
+    "pnl": -3.393013579,
+    "dd": 0.4211827501421207,
+    "trips": 38,
+    "mints": 33,
+    "fills": 115,
+    "experiment_file": "research/sweep2.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 3,
+      "organicTrades": 10,
+      "minBuyers": 4,
+      "minNet": 0.6,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 5,
+      "stale": 1200,
+      "maxHold": 10000,
+      "cooldown": 1500,
+      "flush": 0.8,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -1.554945585,
+    "dd": 0.15564976909999995,
+    "trips": 124,
+    "mints": 74,
+    "fills": 248,
+    "experiment_file": "research/sweep3.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.2,
+      "reversal": 8,
+      "stale": 1500,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "flush": 0.8,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -1.23185436,
+    "dd": 0.12769499649766658,
+    "trips": 101,
+    "mints": 60,
+    "fills": 202,
+    "experiment_file": "research/sweep3.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 10,
+      "organicTrades": 40,
+      "minBuyers": 5,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 8,
+      "stale": 1500,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "flush": 0.8,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -0.8022839,
+    "dd": 0.08619733266595819,
+    "trips": 81,
+    "mints": 48,
+    "fills": 162,
+    "experiment_file": "research/sweep3.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 8,
+      "stale": 1500,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "flush": 0.65,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -0.886523784,
+    "dd": 0.09349392956203018,
+    "trips": 72,
+    "mints": 51,
+    "fills": 144,
+    "experiment_file": "research/sweep3.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 20,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "short": 20,
+      "medium": 100,
+      "trail": 0.2,
+      "reversal": 3,
+      "stale": 900,
+      "maxHold": 5000,
+      "cooldown": 600,
+      "buyHigh": 0.95,
+      "highLookback": 100
+    },
+    "fee": 1,
+    "pnl": -3.937449653,
+    "dd": 0.4007306636546345,
+    "trips": 196,
+    "mints": 91,
+    "fills": 498,
+    "experiment_file": "research/sweep4.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 10,
+      "organicTrades": 40,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "short": 30,
+      "medium": 150,
+      "trail": 0.25,
+      "reversal": 4,
+      "stale": 900,
+      "maxHold": 6000,
+      "cooldown": 1200,
+      "buyHigh": 0.95,
+      "highLookback": 150
+    },
+    "fee": 1,
+    "pnl": -4.315448874,
+    "dd": 0.43714584437465287,
+    "trips": 76,
+    "mints": 49,
+    "fills": 207,
+    "experiment_file": "research/sweep4.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "short": 40,
+      "medium": 200,
+      "trail": 0.25,
+      "reversal": 4,
+      "stale": 900,
+      "maxHold": 6000,
+      "cooldown": 1200,
+      "buyHigh": 0.95,
+      "highLookback": 150,
+      "accel": 0.4
+    },
+    "fee": 1,
+    "pnl": -3.980764586,
+    "dd": 0.40303385914913825,
+    "trips": 121,
+    "mints": 74,
+    "fills": 307,
+    "experiment_file": "research/sweep4.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "short": 40,
+      "medium": 200,
+      "trail": 0.25,
+      "reversal": 4,
+      "stale": 900,
+      "maxHold": 6000,
+      "cooldown": 1200,
+      "buyHigh": 0.95,
+      "highLookback": 150,
+      "flush": 0.8
+    },
+    "fee": 1,
+    "pnl": -1.592161577,
+    "dd": 0.17284737137112605,
+    "trips": 138,
+    "mints": 75,
+    "fills": 276,
+    "experiment_file": "research/sweep4.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 8,
+      "stale": 1500,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "flush": 0.8,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -2.195487169,
+    "dd": 0.2453339950734944,
+    "trips": 114,
+    "mints": 60,
+    "fills": 283,
+    "experiment_file": "research/sweep5.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 10,
+      "organicTrades": 40,
+      "minBuyers": 5,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 8,
+      "stale": 1500,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "flush": 0.8,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -1.263099075,
+    "dd": 0.18390140397767385,
+    "trips": 89,
+    "mints": 48,
+    "fills": 218,
+    "experiment_file": "research/sweep5.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 8,
+      "stale": 1500,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "flush": 0.65,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -1.119103938,
+    "dd": 0.19492845338769604,
+    "trips": 92,
+    "mints": 51,
+    "fills": 223,
+    "experiment_file": "research/sweep5.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 3,
+      "organicTrades": 10,
+      "minBuyers": 4,
+      "minNet": 0.6,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 5,
+      "stale": 1200,
+      "maxHold": 10000,
+      "cooldown": 1500,
+      "flush": 0.8,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -2.810175445,
+    "dd": 0.31014673823437255,
+    "trips": 150,
+    "mints": 74,
+    "fills": 370,
+    "experiment_file": "research/sweep5.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.8,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -3.51122273,
+    "dd": 0.3726032570844272,
+    "trips": 140,
+    "mints": 83,
+    "fills": 375,
+    "experiment_file": "research/sweep6.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.65,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -0.273581068,
+    "dd": 0.17410091730955857,
+    "trips": 88,
+    "mints": 54,
+    "fills": 241,
+    "experiment_file": "research/sweep6.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10,
+      "minLowGain": 0.15
+    },
+    "fee": 1,
+    "pnl": -3.241053021,
+    "dd": 0.45469204578171674,
+    "trips": 56,
+    "mints": 47,
+    "fills": 252,
+    "experiment_file": "research/sweep6.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 8,
+      "organicTrades": 50,
+      "minBuyers": 5,
+      "minNet": 1.5,
+      "dip": false,
+      "trail": 0.28,
+      "reversal": 12,
+      "creatorExit": 3,
+      "stale": 2000,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "buyHigh": 0.9,
+      "addGain": 1.01,
+      "addDelay": 15,
+      "minLowGain": 0.1
+    },
+    "fee": 1,
+    "pnl": -3.392204023,
+    "dd": 0.4114196394208294,
+    "trips": 42,
+    "mints": 36,
+    "fills": 185,
+    "experiment_file": "research/sweep6.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 8,
+      "organicTrades": 50,
+      "minAge": 300,
+      "minBuySlots": 4,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 8,
+      "stale": 2000,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -3.805779408,
+    "dd": 0.42534870687428317,
+    "trips": 50,
+    "mints": 39,
+    "fills": 178,
+    "experiment_file": "research/sweep7.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 8,
+      "organicTrades": 80,
+      "minAge": 1000,
+      "minBuySlots": 5,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 8,
+      "stale": 2000,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -3.067417916,
+    "dd": 0.3140655471540845,
+    "trips": 82,
+    "mints": 51,
+    "fills": 238,
+    "experiment_file": "research/sweep7.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 15,
+      "organicTrades": 100,
+      "minAge": 1000,
+      "minBuySlots": 5,
+      "minBuyers": 6,
+      "minNet": 2,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 8,
+      "stale": 2000,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "buyHigh": 0.9
+    },
+    "fee": 1,
+    "pnl": -3.323125343,
+    "dd": 0.3394511491380201,
+    "trips": 75,
+    "mints": 46,
+    "fills": 212,
+    "experiment_file": "research/sweep7.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 50,
+      "minAge": 300,
+      "minBuySlots": 4,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 8,
+      "stale": 2000,
+      "maxHold": 10000,
+      "cooldown": 3000,
+      "buyHigh": 0.9,
+      "flush": 0.8
+    },
+    "fee": 1,
+    "pnl": -1.701778061,
+    "dd": 0.1845165376796689,
+    "trips": 83,
+    "mints": 51,
+    "fills": 201,
+    "experiment_file": "research/sweep7.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 12,
+      "creatorExit": 3,
+      "stale": 2000,
+      "maxHold": 12000,
+      "cooldown": 3000,
+      "flush": 0.6,
+      "buyHigh": 0.85,
+      "addGain": 1.01,
+      "addDelay": 15
+    },
+    "fee": 1,
+    "pnl": -1.861207369,
+    "dd": 0.19300125373579957,
+    "trips": 86,
+    "mints": 54,
+    "fills": 217,
+    "experiment_file": "research/sweep8.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.6,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -2.297069257,
+    "dd": 0.23800698470000003,
+    "trips": 86,
+    "mints": 54,
+    "fills": 232,
+    "experiment_file": "research/sweep8.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.7,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -0.44172038,
+    "dd": 0.20323949416557097,
+    "trips": 93,
+    "mints": 59,
+    "fills": 263,
+    "experiment_file": "research/sweep8.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": true,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.65,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": 0.267518846,
+    "dd": 0.23655921038343597,
+    "trips": 135,
+    "mints": 90,
+    "fills": 337,
+    "experiment_file": "research/sweep8.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 3,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 0.6,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.6,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -2.379982117,
+    "dd": 0.2462982707,
+    "trips": 93,
+    "mints": 59,
+    "fills": 250,
+    "experiment_file": "research/sweep9.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 8,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.6,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -2.133629571,
+    "dd": 0.22166301610000005,
+    "trips": 77,
+    "mints": 48,
+    "fills": 206,
+    "experiment_file": "research/sweep9.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.3,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.5,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -1.480655347,
+    "dd": 0.1544368626638043,
+    "trips": 74,
+    "mints": 48,
+    "fills": 187,
+    "experiment_file": "research/sweep9.jsonl"
+  },
+  {
+    "params": {
+      "minReserve": 5,
+      "organicTrades": 30,
+      "minBuyers": 4,
+      "minNet": 1,
+      "dip": false,
+      "trail": 0.25,
+      "reversal": 20,
+      "creatorExit": 5,
+      "stale": 2500,
+      "maxHold": 15000,
+      "cooldown": 3000,
+      "flush": 0.65,
+      "buyHigh": 0.85,
+      "addGain": 0.99,
+      "addDelay": 10
+    },
+    "fee": 1,
+    "pnl": -1.372854482,
+    "dd": 0.17380426517065295,
+    "trips": 93,
+    "mints": 54,
+    "fills": 256,
+    "experiment_file": "research/sweep9.jsonl"
+  }
+]
